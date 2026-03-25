@@ -1,0 +1,27 @@
+.claude/
+
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.env
+
+# Debug / diagnóstico
+vision-worker/diag_*.png
+vision-worker/debug_crops/
+vision-worker/debug_seats/
+Capturar.PNG
+
+# Engenharia reversa (extraídos)
+extracted_modules/
+HUD_PLO6_26.pyc_extracted/
+HUD_PLO6_26.pyc.extracted/
+
+# Artefatos / capturas grandes na raiz
+*.PNG
+Captura*.jpg
+vision-worker/build/
+
+# Dependências instaladas localmente
+vision-worker/PIL/
+vision-worker/pillow-*.dist-info/
